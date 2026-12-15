@@ -38,6 +38,6 @@ No activity tracked
 
 ## 🤝 Connect with me
 
-Have a freelance project in mind? [Message me on LinkedIn](https://www.linkedin.com/in/sameer-sachan-4610b4223/).
+Have a freelance project in mind? [Email me](mailto:sachansameer8@outlook.com) or [message me on LinkedIn](https://www.linkedin.com/in/sameer-sachan-4610b4223/).
 
 For Car Sathi feedback or feature ideas, [open an issue](https://github.com/Zoro7982/Mileage-Calculator-for-my-car/issues/new).
