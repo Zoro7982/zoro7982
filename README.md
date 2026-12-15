@@ -2,11 +2,23 @@
 
 ## Hey, I’m Sameer 👋
 
-I build games and tools with Python and JavaScript. Two of my projects started with a PDF. In one, I wanted to control exactly where a page gets cut. In the other, I wanted to ask the document a question.
+I build Python apps, browser tools, and the occasional arcade game. Right now I’m working on a question that comes up at the fuel pump.
 
-And sometimes I just want to fly a spaceship.
+## 🚗 [Car Sathi](https://github.com/zoro7982/Mileage-Calculator-for-my-car) · Dual-fuel mileage calculator
 
-### 🕹️ Select a project
+**If I drive 400 km and spend 100 km on petrol, what mileage did I get from 9 kg of CNG?**
+
+Car Sathi counts only the 300 km driven on CNG. That works out to **33.33 km/kg**. For the cost per kilometre, it includes both fuels across the full trip.
+
+Track multiple cars, compare monthly fuel bills, and log fill-ups offline or sync them across devices.
+
+**Built with** &nbsp; `Python` · `Flet` · `Supabase`
+
+## 🛰️ GitHub activity
+
+![Public GitHub contributions by day, active days, longest streak and peak daily contributions](activity.svg)
+
+### 🕹️ More projects
 
 | Project | What you can do | Built with |
 | :--- | :--- | :--- |
@@ -14,8 +26,4 @@ And sometimes I just want to fly a spaceship.
 | [**SplitSheet**](https://github.com/zoro7982/a3-pdf-splitter) | Drag a line across an A3 preview to split it into two pages. The PDF stays in your browser. | JavaScript |
 | [**QA Bot**](https://github.com/zoro7982/QA-bot) | Upload a PDF and ask questions about its text through an API. | Python · FastAPI · Groq |
 
-### 🧩 Side quests
-
-I keep my [Python practice on Exercism](https://github.com/zoro7982/Exercism) here too. If you’re curious where I started with Boot.dev, take a look at [BookBot](https://github.com/zoro7982/bookbot).
-
-[Explore all my repositories →](https://github.com/zoro7982?tab=repositories)
+[Python practice on Exercism](https://github.com/zoro7982/Exercism) · [Explore all repositories →](https://github.com/zoro7982?tab=repositories)
