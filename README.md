@@ -18,6 +18,14 @@ Track multiple cars, compare monthly fuel bills, and log fill-ups offline or syn
 
 ![Public GitHub contributions by day, active days, longest streak and peak daily contributions](activity.svg)
 
+### 📊 This week I spent my coding time on
+
+<!-- weekly:start -->
+```text
+No activity tracked
+```
+<!-- weekly:end -->
+
 ### 🕹️ More projects
 
 | Project | What you can do | Built with |
@@ -27,3 +35,9 @@ Track multiple cars, compare monthly fuel bills, and log fill-ups offline or syn
 | [**QA Bot**](https://github.com/zoro7982/QA-bot) | Upload a PDF and ask questions about its text through an API. | Python · FastAPI · Groq |
 
 [Python practice on Exercism](https://github.com/zoro7982/Exercism) · [Explore all repositories →](https://github.com/zoro7982?tab=repositories)
+
+## 🤝 Connect with me
+
+Have a freelance project in mind? [Message me on LinkedIn](https://www.linkedin.com/in/sameer-sachan-4610b4223/).
+
+For Car Sathi feedback or feature ideas, [open an issue](https://github.com/Zoro7982/Mileage-Calculator-for-my-car/issues/new).
