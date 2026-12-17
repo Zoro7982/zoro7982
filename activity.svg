@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 316" font-family="monospace"><rect width="960" height="316" rx="18" fill="#07152e"/>
 <text x="30" y="32" fill="#57efc0" font-size="16">◆  CONTRIBUTION LOG</text>
-<text x="667" y="32" fill="#b8cae5" font-size="14">14 Dec 2025 — 16 Dec 2026</text>
+<text x="667" y="32" fill="#b8cae5" font-size="14">14 Dec 2025 — 17 Dec 2026</text>
 <rect x="70" y="160" width="13" height="13" rx="3" fill="#1d3050"><title>2025-12-14 · 0</title></rect>
 <rect x="70" y="176" width="13" height="13" rx="3" fill="#1d3050"><title>2025-12-15 · 0</title></rect>
 <rect x="70" y="192" width="13" height="13" rx="3" fill="#1d3050"><title>2025-12-16 · 0</title></rect>
@@ -380,10 +380,11 @@
 <rect x="902" y="160" width="13" height="13" rx="3" fill="#1d3050"><title>2026-12-13 · 0</title></rect>
 <rect x="902" y="176" width="13" height="13" rx="3" fill="#1d3050"><title>2026-12-14 · 0</title></rect>
 <rect x="902" y="192" width="13" height="13" rx="3" fill="#175f72"><title>2026-12-15 · 1</title></rect>
-<rect x="902" y="208" width="13" height="13" rx="3" fill="#ffb568"><title>2026-12-16 · 7</title></rect>
-<text x="30" y="84" fill="#fff1cf" font-size="35">62</text>
+<rect x="902" y="208" width="13" height="13" rx="3" fill="#ffb568"><title>2026-12-16 · 11</title></rect>
+<rect x="902" y="224" width="13" height="13" rx="3" fill="#52ebbf"><title>2026-12-17 · 3</title></rect>
+<text x="30" y="84" fill="#fff1cf" font-size="35">69</text>
 <text x="30" y="108" fill="#b8cae5" font-size="13">CONTRIBUTIONS</text>
-<text x="265" y="84" fill="#fff1cf" font-size="35">21</text>
+<text x="265" y="84" fill="#fff1cf" font-size="35">22</text>
 <text x="265" y="108" fill="#b8cae5" font-size="13">ACTIVE DAYS</text>
 <text x="500" y="84" fill="#fff1cf" font-size="35">7 days</text>
 <text x="500" y="108" fill="#b8cae5" font-size="13">BEST STREAK</text>
